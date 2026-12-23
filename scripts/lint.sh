@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+python3 scripts/check-agent-docs.py
 ./scripts/verify-config.sh
 ./scripts/check-error-texts.sh
 .tools/actionlint .github/workflows/*.yml
